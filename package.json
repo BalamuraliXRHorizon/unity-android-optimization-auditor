@@ -1,0 +1,11 @@
+{
+  "name": "com.xrhorizon.android-optimization-auditor",
+  "version": "1.0.0",
+  "displayName": "Android Optimization Auditor",
+  "description": "Unity editor tool to analyze Android build size, detect large assets, duplicate textures, unused assets and optimization issues.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Balamuraleekrishna CM",
+    "url": "https://github.com/BalamuraliXRHorizon"
+  }
+}
